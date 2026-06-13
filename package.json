@@ -1,0 +1,19 @@
+{
+  "name": "bro-reactor",
+  "version": "1.0.0",
+  "description": "Reacts with :ivebeenabadbrother: everytime \"8\" or \"bro\" is mentioned",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "pnpm exec tsx .",
+    "build": "pnpm exec esbuild . --bundle --platform=node --target=node24.16.0 --outfile=dist.js"
+  },
+  "packageManager": "pnpm@11.5.3",
+  "dependencies": {
+    "discord.js": "^14.26.4"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "esbuild": "^0.28.0",
+    "tsx": "^4.22.4"
+  }
+}
