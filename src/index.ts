@@ -1,7 +1,10 @@
 import { Client, GatewayIntentBits, Message, OmitPartialGroupDMChannel, EmojiIdentifierResolvable, Guild, GuildEmoji } from "discord.js";
 
 const EMOJI_NAME:string = 'ivebeenabadbrother';
-const BRO_REGEX:RegExp = /\b(8|bro)\b/mi;
+
+// this is the most evil line of regex ever writen
+const DATE_REGEX:RegExp = /\b(?:dec(?:ember)?\.?\s*(?:30(?:th)?|thirtieth|thirty)|(?:30(?:th)?|thirtieth)\s+(?:of\s+)?dec(?:ember)?|12[\/.-]30|30[\/.-]12)\b/mi;
+const BRO_REGEX:RegExp = /\b(8|eight|bro|brother|the story continues|family bigger than 3)\b/mi;
 
 let client:Client;
 
@@ -32,7 +35,7 @@ async function main():Promise<void>
 
 async function onMessage(message: OmitPartialGroupDMChannel<Message<boolean>>): Promise<void>
 {
-  if (!BRO_REGEX.test(message.content)) return;
+  if (!DATE_REGEX.test(message.content) && !BRO_REGEX.test(message.content)) return;
 
   console.log(`"${message.content}" contains the word... :pureevil:`);
 
