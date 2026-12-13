@@ -1,7 +1,7 @@
 FROM node:24.16.0 AS builder
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME/bin:$PATH"
-RUN corepack enable
+RUN npm install -g pnpm
 
 COPY . /app
 
