@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "dotenv": "^17.4.2",
-    "esbuild": "^0.28.0",
+    "esbuild": "^0.28.2",
     "tsx": "^4.22.4"
   }
 }
